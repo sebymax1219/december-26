@@ -1,0 +1,42 @@
+const $=id=>document.getElementById(id);
+const calendar=$('calendar'), modal=$('modal');
+const YEAR=2026, STORAGE_KEY='sara-advent-2026';
+// Agregue los regalos siguientes aquí. No publique contenido futuro si quiere mantenerlo secreto.
+const surprises={
+1:{icon:'💌',title:'Una Navidad diferente',message:`Mi amor,
+
+Este diciembre quería regalarte algo diferente. Algo que no pudieras encontrar en ninguna tienda, porque está hecho única y exclusivamente para ti.
+
+Durante estos 24 días tendrás una pequeña sorpresa que preparé con mucho amor. Quiero recordar contigo lo que hemos vivido y disfrutar de todo lo bonito que nos espera en nuestro primer diciembre juntos.
+
+Espero que disfrutes cada una tanto como yo disfruto tenerte en mi vida.
+
+Te amo. 🩵`},
+2:{icon:'📸',title:'Capítulo I — La noche en que comenzó todo',message:`23 de mayo de 2026
+
+Quién iba a pensar que una salida de fiesta con nuestros amigos terminaría siendo el comienzo de algo tan bonito.
+
+Tú por tu lado, yo por el mío, sin imaginar lo que esa noche nos tenía preparado.
+
+Te vi, pasó un rato y me animé a invitarte a bailar. Entre bailes, conversaciones y besos, terminamos pasando una noche demasiado bacana.
+
+Me diste tu número y tu Instagram, y al día siguiente recibí un mensaje tuyo que terminó en nuestra primera llamada.
+
+En ese momento no sabía todo lo que vendría después, ni lo importante que llegarías a ser para mí.
+
+Qué bonito haber coincidido contigo aquella noche, mi amor. Si pudiera volver a ese día, volvería a invitarte a bailar. 🩵`,chapter:true}
+};
+let opened=[];try{const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||'[]');if(Array.isArray(saved))opened=[...new Set(saved.filter(d=>Number.isInteger(d)&&d>=1&&d<=24))]}catch{}
+const unlockTime=d=>Date.UTC(YEAR,11,d,5), isUnlocked=d=>Date.now()>=unlockTime(d);
+function progress(){$('progress-text').textContent=`${opened.length} / 24`;$('progress-bar').style.width=`${opened.length/24*100}%`}
+const gifts=[];let opening=false;
+for(let d=1;d<=24;d++){const b=document.createElement('button');b.type='button';b.className='gift';if([1,8,16,20].includes(d))b.classList.add('large');if([5,13].includes(d))b.classList.add('tall');if(d===24)b.classList.add('special');b.onclick=()=>{if(opening||modal.open)return;if(!isUnlocked(d)){openGift(d);return}opening=true;b.classList.add('unwrapping');setTimeout(()=>{b.classList.remove('unwrapping');opening=false;openGift(d)},matchMedia('(prefers-reduced-motion: reduce)').matches?0:650)};calendar.append(b);gifts.push({d,b,state:''})}
+function updateCalendar(){for(const g of gifts){const {d,b}=g,u=isUnlocked(d),o=u&&opened.includes(d),state=`${u}-${o}`;if(g.state===state)continue;g.state=state;b.classList.toggle('unlocked',u);b.classList.toggle('opened',o);b.innerHTML=`<span class="gift-icon">${o?'🩵':u?'🎁':'🔒'}</span><span class="gift-number">${String(d).padStart(2,'0')}</span><span class="gift-label">${d===24?'LA GRAN SORPRESA':o?'Abierto':u?'Para ti':''}</span>`;b.setAttribute('aria-label',`Día ${d}, ${o?'abierto':u?'disponible':'bloqueado'}`)}}
+function perspective(who){$('chapter-photo').src=`capitulo1-${who}.jpg`;$('chapter-caption').textContent=who==='ella'?'Tú, disfrutando una noche con tus amigas.':'Yo, disfrutando una noche con mis amigos.';for(const x of ['ella','yo'])$(x).setAttribute('aria-pressed',String(x===who))}
+$('ella').onclick=()=>perspective('ella');$('yo').onclick=()=>perspective('yo');
+function openGift(d){$('modal-date').textContent=`${d} de diciembre`;$('chapter').hidden=true;$('modal-photo').hidden=true;$('modal-photo').removeAttribute('src');$('modal-link').hidden=true;$('modal-link').removeAttribute('href');let s,celebrate=false;if(!isUnlocked(d)){s={icon:'🔒',title:'Todavía no, mi amor',message:`Tu sorpresa estará disponible el ${d} de diciembre.\n\nLa espera puede valer la pena. 🩵`};$('modal-button').textContent='Esperaré 🩵'}else if(!surprises[d]){s={icon:'🎁',title:'Un poquito más, mi amor',message:'Tu regalito está en preparación. 🩵'};$('modal-button').textContent='Volver 🩵'}else{s=surprises[d];$('modal-button').textContent='Guardar en mi corazón 🩵';if(s.chapter){$('chapter').hidden=false;perspective('ella')}if(s.photo){$('modal-photo').src=s.photo;$('modal-photo').hidden=false}if(s.link){$('modal-link').href=s.link;$('modal-link').textContent=s.linkText||'Descubrir sorpresa';$('modal-link').hidden=false}if(!opened.includes(d)){opened.push(d);try{localStorage.setItem(STORAGE_KEY,JSON.stringify(opened))}catch{}progress();updateCalendar();celebrate=true}}$('modal-icon').textContent=s.icon;$('modal-title').textContent=s.title;$('modal-message').textContent=s.message;modal.showModal();modal.scrollTop=0;if(celebrate)confetti()}
+$('close-modal').onclick=$('modal-button').onclick=()=>modal.close();modal.addEventListener('click',e=>{if(e.target===modal)modal.close()});
+function countdown(){const next=Array.from({length:24},(_,i)=>i+1).find(d=>!isUnlocked(d));const t=next?Math.max(0,Math.ceil((unlockTime(next)-Date.now())/1000)):0;$('countdown-label').textContent=next?`PRÓXIMA SORPRESA · DÍA ${next}`:'¡FELIZ NAVIDAD, MI AMOR! 🩵';for(const [id,n] of [['hours',Math.floor(t/3600)],['minutes',Math.floor(t%3600/60)],['seconds',t%60]])$(id).textContent=String(n).padStart(2,'0')}
+const colors=['#91c9ed','#e8a9c4','#edc985','#ffffff'];for(let i=0;i<20;i++){const l=document.createElement('div');l.className='light';l.style.background=l.style.color=colors[i%4];l.style.animationDelay=`${Math.random()*2}s`;$('lights').append(l)}for(let i=0;i<40;i++){const f=document.createElement('span');f.className='snowflake';f.textContent=['❄','❅','❆','•'][i%4];Object.assign(f.style,{left:`${Math.random()*100}%`,fontSize:`${8+Math.random()*17}px`,animationDuration:`${7+Math.random()*10}s`,animationDelay:`${-Math.random()*15}s`});$('snow').append(f)}
+function confetti(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;const layer=document.createElement('div');layer.className='particle-layer';modal.append(layer);for(let i=0;i<55;i++){const p=document.createElement('span');p.className='particle';p.textContent=['🩵','✧','❄','✦'][i%4];Object.assign(p.style,{left:`${Math.random()*100}%`,fontSize:`${10+Math.random()*20}px`,color:colors[i%4],animationDuration:`${2+Math.random()*2}s`});layer.append(p)}setTimeout(()=>layer.remove(),4500)}
+progress();updateCalendar();countdown();setInterval(()=>{updateCalendar();countdown()},1000);
