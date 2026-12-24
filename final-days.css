@@ -85,3 +85,197 @@
 @keyframes twinkle{to{opacity:.45}}
 @media(max-width:480px){.final-days .pair{grid-template-columns:1fr}.final-days .polaroid img{height:145px}.final-days .letter{font-size:16px}}
 @media(prefers-reduced-motion:reduce){.final-days,.final-days *{animation:none!important;transition:none!important}}
+
+/* Día 19 · Un cuarto lleno de bombas y recuerdos */
+.final-days .birthday-room{
+ position:relative;overflow:hidden;isolation:isolate;
+ padding:20px 14px 17px;border:1px solid #d1ae83;border-radius:16px;
+ background:radial-gradient(ellipse at 50% 7%,#a15a6c 0%,#6e2646 38%,#43182c 75%,#29344d 100%);
+ box-shadow:0 12px 26px #43182c35,inset 0 0 45px #2a102767;
+}
+.final-days .birthday-room::before{
+ content:"";position:absolute;inset:0;z-index:-1;opacity:.65;pointer-events:none;
+ background-image:radial-gradient(circle,#fddda6 1px,transparent 2px),radial-gradient(circle,#b3dcf5 1px,transparent 2px);
+ background-position:0 0,19px 24px;background-size:43px 47px,67px 61px;
+ mask-image:linear-gradient(#000,transparent 95%);
+}
+.final-days .birthday-sparkles{text-align:center;letter-spacing:9px;color:#f8dcae;font-size:15px}
+.final-days .birthday-foil{display:flex;justify-content:center;gap:5px;line-height:.95;height:112px;align-items:center;transform:rotate(-4deg);margin:0 auto 12px}
+.final-days .birthday-foil span{
+ font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:105px;
+ color:#e5b86e;background:linear-gradient(150deg,#9a6940 2%,#ffefd0 20%,#ca9c59 39%,#f8dca1 51%,#9e703e 70%,#f6d496 85%);
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+ -webkit-text-stroke:1px #ffe3b2;filter:drop-shadow(0 5px 6px #2a112a99);
+}
+.final-days .birthday-hanging{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 16px;align-items:start}
+.final-days .birthday-hanger{position:relative;display:flex;flex-direction:column;align-items:center;padding-top:4px;min-width:0}
+.final-days .helium-balloon{
+ --balloon:#b9728a;position:relative;width:66px;height:82px;
+ border-radius:50% 50% 46% 46% / 46% 46% 56% 56%;
+ background:radial-gradient(ellipse at 28% 22%,#ffffffbb 0%,transparent 27%),radial-gradient(ellipse at 38% 32%,var(--balloon) 15%,var(--balloon) 43%,#331625 119%);
+ box-shadow:inset -5px -5px 14px #1d0f3b42,0 8px 15px #170b214d;
+ transform-origin:50% 100%;animation:birthday-float 4.2s ease-in-out infinite alternate;
+}
+.final-days .hanger-1 .helium-balloon{--balloon:#d8b47b;animation-delay:-1.5s}
+.final-days .hanger-2 .helium-balloon{--balloon:#a1cbe4;animation-delay:-2.2s}
+.final-days .hanger-3 .helium-balloon{--balloon:#a94e72;animation-delay:-.8s}
+.final-days .helium-balloon::after{content:"";position:absolute;left:calc(50% - 5px);bottom:-5px;width:10px;height:8px;background:var(--balloon);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.final-days .helium-balloon i{position:absolute;top:calc(100% + 5px);left:50%;height:25px;width:12px;border-left:1px solid #e7cfb1;border-radius:30%;transform:rotate(-8deg)}
+.final-days .birthday-keepsake{margin-top:29px;width:100%;max-width:190px;padding:6px 6px 13px;transform:rotate(-3deg);background:#fff7ed;border-radius:2px;box-shadow:0 7px 14px #250c2166}
+.final-days .hanger-1 .birthday-keepsake,.final-days .hanger-2 .birthday-keepsake{transform:rotate(3deg)}
+.final-days .birthday-keepsake::before{height:11px;width:27px;left:calc(50% - 13px);top:-5px;background:#dfbf89}
+.final-days .birthday-keepsake img{width:100%;height:auto;aspect-ratio:4/5;object-fit:contain;background:#eee2d6;border-radius:1px}
+#new-surprise.final-days .birthday-caption{text-align:center;color:#fce3c3;font-style:italic;font-size:15px;margin:25px 0 0}
+@keyframes birthday-float{from{transform:translateY(0) rotate(-5deg)}to{transform:translateY(-6px) rotate(5deg)}}
+@media(prefers-reduced-motion:reduce){.final-days .helium-balloon{animation:none}}
+/* Special stationery collection · December 2026 */
+.final-modal .modal-content{padding:32px 20px 25px}
+.final-modal{max-width:560px}
+.final-modal #modal-icon{font-size:31px;margin:10px 0 3px}
+.final-modal #modal-title{margin:9px 0 16px;font-weight:400;letter-spacing:-.025em}
+.final-modal #modal-date{font-size:11px;font-weight:500;letter-spacing:.22em}
+.final-modal:not(.christmas-modal){background:radial-gradient(ellipse at top,#f8e4dc,#fdf8ef 62%,#ebd9d4);border:2px solid #b78761}
+.final-modal #modal-button{width:auto;min-width:170px;padding:13px 22px;border-radius:30px;box-shadow:0 5px 16px #6c243b30}
+#new-surprise.final-days{margin:18px 0 24px}
+#new-surprise.final-days .intro{font-style:italic;line-height:1.65;font-size:16px;max-width:330px;margin:3px auto 23px}
+#new-surprise.final-days .love-paper{
+ position:relative;isolation:isolate;margin:24px 0 17px;padding:25px 22px 24px;
+ background:radial-gradient(ellipse at 10% 0,#fffdf6,#faf1df 70%,#f2e3c8);
+ color:#4c2837;border:1px solid #b89a71;border-radius:3px;
+ box-shadow:0 12px 24px #45203526,0 2px 4px #45203521,inset 0 0 32px #b78c5a12;
+}
+#new-surprise.final-days .love-paper::before{content:"";position:absolute;inset:7px;z-index:-1;border:1px solid #b78c6155;pointer-events:none}
+#new-surprise.final-days .love-paper::after{content:"";position:absolute;top:-1px;right:-1px;width:23px;height:23px;clip-path:polygon(0 0,100% 100%,0 100%);background:linear-gradient(145deg,#fff9eb,#e1cba4);box-shadow:-2px 2px 4px #5b2c3830}
+#new-surprise.final-days .paper-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;color:#76394d;font-size:13px;font-style:italic;letter-spacing:.04em}
+#new-surprise.final-days .paper-rule{display:flex;align-items:center;gap:10px;justify-content:center;color:#ad8054;margin:10px 0 15px;font-size:11px}
+#new-surprise.final-days .paper-rule::before,#new-surprise.final-days .paper-rule::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#b68b5d)}
+#new-surprise.final-days .paper-rule::after{transform:rotate(180deg)}
+#new-surprise.final-days .love-paper .letter{white-space:pre-line;font-family:Georgia,'Times New Roman',serif;font-size:16.5px;line-height:1.9;text-align:left;color:#492938;margin:0;padding:0;background:none}
+#new-surprise.final-days .paper-bottom{position:relative;display:flex;flex-direction:column;text-align:left;border-top:1px solid #bc94706e;margin:21px 0 0;padding-top:13px;color:#7e3c51;min-height:68px}
+#new-surprise.final-days .paper-bottom>span:first-child{font-style:italic;font-size:13px}
+#new-surprise.final-days .paper-bottom strong{font-family:'Snell Roundhand','Apple Chancery','Brush Script MT',Georgia,serif;font-size:28px;font-weight:normal;font-style:italic}
+#new-surprise.final-days .paper-seal{position:absolute;right:5px;top:13px;display:grid;place-items:center;width:45px;height:45px;border-radius:50%;background:radial-gradient(circle at 35% 25%,#b9697f,#76253f 60%,#42142b);box-shadow:0 3px 7px #50253660,inset 0 0 0 3px #8f4860,inset 0 0 0 5px #d795a14d;transform:rotate(-12deg);font-size:18px}
+#new-surprise.final-days .paper-photo{background:#fffdf7;margin:22px 0 10px;padding:8px 8px 16px;border:1px solid #d3c0a4;box-shadow:0 4px 10px #46243420;transform:rotate(-1.1deg)}
+#new-surprise.final-days .paper-photo img{margin:0;border-radius:0;background:#eedfce;max-height:500px}
+#new-surprise.final-days .envelopes{gap:17px}
+#new-surprise.final-days .env{min-height:108px;gap:12px;border:1px solid #cfa476;background:linear-gradient(153deg,#9d5067,#641e37 48%,#3d1428);border-radius:9px;box-shadow:0 8px 18px #4b223b35,inset 0 0 0 4px #efd8b71b;overflow:hidden}
+#new-surprise.final-days .env::before{content:"";position:absolute;inset:5px;pointer-events:none;border:1px solid #d8b28263;border-radius:5px}
+#new-surprise.final-days .env[aria-expanded=true]{background:linear-gradient(145deg,#44617b,#202d47)}
+#new-surprise.final-days .env .fold{flex-basis:90px;height:58px;background:linear-gradient(155deg,#f9e9ce,#d8b68a);border:1px solid #d1b287;box-shadow:0 3px 6px #210c2055;overflow:hidden;isolation:isolate}
+#new-surprise.final-days .fold::before{width:65px;height:65px;top:-33px;background:#fff2d8;border:1px solid #d4b38a;box-shadow:0 2px 3px #8d5c3c33}
+#new-surprise.final-days .fold b{width:27px;height:27px;line-height:25px;background:radial-gradient(circle at 30% 20%,#bb7182,#682238);box-shadow:0 2px 4px #46233499,inset 0 0 0 2px #a66076}
+#new-surprise.final-days .env strong{font-size:17px;line-height:1.35;color:#fff4e3}
+#new-surprise.final-days .envelope-letter:not([hidden]){animation:letter-unfold .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes letter-unfold{from{opacity:0;transform:translateY(-15px) scale(.96);transform-origin:top}to{opacity:1;transform:none}}
+/* Birthday: room decorated with garlands, foil age and floating bouquets. */
+#new-surprise.final-day-19 .birthday-room{padding:34px 17px 20px;background:radial-gradient(ellipse at 50% 17%,#a76d7a 0%,#79314b 34%,#4d1d36 66%,#29334c 100%);border:2px solid #d2a875;box-shadow:inset 0 0 0 5px #f0d1a119,0 13px 29px #461a3836}
+#new-surprise.final-day-19 .party-bunting{display:flex;justify-content:space-around;position:absolute;top:1px;left:6%;right:6%;height:27px;z-index:2;border-top:1px solid #e8c58c;transform:rotate(-2deg)}
+#new-surprise.final-day-19 .party-bunting i{width:18px;height:24px;background:#d9b377;clip-path:polygon(0 0,100% 0,50% 100%);filter:drop-shadow(0 2px 2px #2b1028)}
+#new-surprise.final-day-19 .party-bunting i:nth-child(3n+1){background:#d6bad0}
+#new-surprise.final-day-19 .party-bunting i:nth-child(3n+2){background:#a9d7ef}
+#new-surprise.final-day-19 .birthday-foil{height:138px;margin:2px auto 14px;position:relative;z-index:2}
+#new-surprise.final-day-19 .birthday-foil span{font-size:clamp(100px,31vw,146px);-webkit-text-stroke:1px #ffe5a9;filter:drop-shadow(0 8px 5px #280b25a0)}
+#new-surprise.final-day-19 .party-cluster{position:absolute;top:45px;left:8px;width:93px;height:145px;pointer-events:none;z-index:1;transform:rotate(-12deg)}
+#new-surprise.final-day-19 .cluster-right{left:auto;right:8px;transform:rotate(12deg)}
+#new-surprise.final-day-19 .party-cluster i{position:absolute;border-radius:50% 50% 45% 45% / 47% 47% 57% 57%;width:46px;height:62px;background:radial-gradient(ellipse at 27% 22%,#fffee3b8,transparent 26%),linear-gradient(145deg,#e5c695,#b08049 85%);box-shadow:inset -5px -4px 9px #61274b50,0 4px 8px #200b2b50;transform:rotate(-15deg);animation:birthday-float 4s ease-in-out alternate infinite}
+#new-surprise.final-day-19 .party-cluster i::before{content:"";position:absolute;left:50%;top:100%;width:9px;height:39px;border-left:1px solid #f4d7b9;border-radius:50%}
+#new-surprise.final-day-19 .party-cluster i:nth-child(2){left:34px;top:13px; background:radial-gradient(ellipse at 27% 22%,#ffffffb8,transparent 26%),linear-gradient(145deg,#c8eaff,#7698b7 85%);animation-delay:-1.7s}
+#new-surprise.final-day-19 .party-cluster i:nth-child(3){left:14px;top:45px;background:radial-gradient(ellipse at 27% 22%,#ffffff92,transparent 26%),linear-gradient(145deg,#c48299,#752541 85%);animation-delay:-2.3s}
+#new-surprise.final-day-19 .birthday-hanging{position:relative;z-index:2;gap:17px 13px}
+#new-surprise.final-day-19 .birthday-hanger{padding:0}
+#new-surprise.final-day-19 .birthday-hanging .helium-balloon{width:73px;height:87px}
+#new-surprise.final-day-19 .birthday-keepsake{padding:6px 6px 15px;box-shadow:0 8px 13px #210c2259}
+#new-surprise.final-day-19 .birthday-keepsake img{height:auto;max-height:none;aspect-ratio:4/5;object-fit:contain}
+#new-surprise.final-day-19 .birthday-caption{margin-top:28px;font-size:16px;line-height:1.7}
+/* Shared activities: stationery rather than plain forms. */
+#new-surprise.final-days .plans-board{padding:20px 15px 8px;background:linear-gradient(120deg,#fffaf0,#f5e4d4);border:1px solid #c6a57e;border-radius:5px;box-shadow:0 8px 22px #55233a19}
+#new-surprise.final-days .checkrow{padding:15px 0;line-height:1.45}
+#new-surprise.final-days .checkrow:last-child{border-bottom:none}
+#new-surprise.final-days .checkrow:has(input:checked){background:#ead7db59}
+#new-surprise.final-days .questions fieldset{background:linear-gradient(145deg,#fffaf2,#f1e0d7);border:1px solid #c6a57e;border-radius:6px;box-shadow:0 4px 12px #55233a12;margin:24px 0;padding:16px 12px}
+#new-surprise.final-days .questions legend{font-size:19px;color:#67273f;font-style:italic;padding:0 7px}
+#new-surprise.final-days .field textarea{border:1px solid #c7aa91;min-height:128px;line-height:28px;padding:10px 12px;background:repeating-linear-gradient(to bottom,#fffcf5 0px,#fffcf5 27px,#e4cabb 28px);background-origin:content-box;background-attachment:local;box-shadow:inset 0 2px 5px #6232490b;border-radius:3px;font-size:16px}
+#new-surprise.final-day-22 .wish{background:linear-gradient(145deg,#fffaf0,#f2e0cc);border:1px solid #c6a57e;border-radius:5px;padding:16px 13px;margin:19px 0;box-shadow:0 5px 15px #55233a1a}
+#new-surprise.final-day-23>.field{background:linear-gradient(145deg,#fffaf2,#f1e0d7);border:1px solid #c6a57e;padding:16px;border-radius:5px;box-shadow:0 5px 15px #55233a1a}
+#new-surprise.final-day-23>.field textarea{min-height:230px}
+#new-surprise.final-days .action{border-radius:22px;padding:12px 18px;box-shadow:0 4px 11px #5b203520}
+#new-surprise.final-days .action.secondary{box-shadow:none;background:#fffaf3;color:#641e37}
+#new-surprise.final-days .capsule{background:radial-gradient(ellipse at top,#7c385c,#36172c 66%,#1f304b);border:2px solid #d1ad79;border-radius:9px;box-shadow:inset 0 0 0 6px #d1ad7922,0 7px 22px #55233a2a;padding:28px 18px}
+#new-surprise.final-days .sealed-letter{background:#fffaf0;border:1px solid #c6a57e;color:#492938}
+#new-surprise.final-day-24 .tree{transform:scale(1.12);margin:23px auto 38px}
+#new-surprise.final-day-24 .love-paper{background:radial-gradient(ellipse at top,#fffcf1,#f8e8d3 85%);color:#492938}
+#new-surprise.final-day-24 .note{font-size:18px;line-height:1.65;color:#702640;background:#f3ded8;border:1px solid #ba827b;box-shadow:inset 0 0 0 4px #fff8e580;margin:22px 0 5px;padding:18px 13px}
+@media(max-width:480px){.final-modal .modal-content{padding:25px 16px 23px}#new-surprise.final-days .love-paper{padding:22px 17px}#new-surprise.final-days .love-paper .letter{font-size:16px}#new-surprise.final-days .env .fold{flex-basis:74px;height:51px}#new-surprise.final-day-19 .party-cluster{transform:scale(.8) rotate(-12deg);transform-origin:top left;left:1px}#new-surprise.final-day-19 .cluster-right{transform:scale(.8) rotate(12deg);transform-origin:top right;right:1px;left:auto}}
+@media(prefers-reduced-motion:reduce){#new-surprise.final-days *,#new-surprise.final-days .envelope-letter{animation:none!important;transition:none!important}}
+/* Keep the final theme dominant over the site's original modal selectors. */
+#modal.final-modal{width:min(calc(100% - 24px),560px);max-width:560px;border:2px solid #b78761;border-radius:20px;color:#492938;background:radial-gradient(ellipse at top,#f8e4dc,#fdf8ef 62%,#ebd9d4);max-height:88vh;overflow-y:auto}
+#modal.final-modal.christmas-modal{color:#fff4ea;border-color:#d9b17d;background:radial-gradient(ellipse at top,#8b4059,#5e203a 43%,#381327 75%,#1d2e48)}
+#modal.final-modal #modal-icon{font-size:31px}
+#modal.final-modal #modal-title{font-size:clamp(28px,6vw,40px)}
+#modal.final-modal.christmas-modal #modal-title{font-size:clamp(34px,7vw,48px)}
+
+/* 19 December: the actual room Sara decorated — lime, royal blue, white and silver. */
+#new-surprise.final-day-19 .birthday-room{
+ --lime:#9dcc39;--royal:#193b92;--white-balloon:#f7f7f1;
+ background:linear-gradient(152deg,#f9f9f4 0%,#e8e9e0 26%,#c5d0d2 45%,#2e4661 72%,#1c2f48 100%);
+ border:1px solid #b8c5cf;border-radius:14px;padding:151px 14px 20px;
+ box-shadow:inset 0 0 0 4px #fff8,0 12px 28px #2c3b4b30;
+}
+#new-surprise.final-day-19 .birthday-room::before{
+ opacity:1;background:linear-gradient(164deg,transparent 0 18%,#eef1ed99 18.1% 18.6%,transparent 18.7% 21%,#20395015 21.1% 21.5%,transparent 21.6%);
+ mask-image:none
+}
+#new-surprise.final-day-19 .ceiling-balloon-row{
+ position:absolute;top:-35px;left:-5%;width:110%;height:180px;z-index:2;display:flex;align-items:flex-start;justify-content:space-around;pointer-events:none
+}
+#new-surprise.final-day-19 .ceiling-balloon{
+ --base:#f6f6ef;--shade:#afb6ba;--lit:#fff;
+ position:relative;width:20%;height:104px;flex-shrink:0;margin:0 -3%;
+ border-radius:50% 50% 46% 46% / 47% 47% 56% 56%;
+ background:radial-gradient(ellipse at 31% 24%,var(--lit) 0%,transparent 27%),radial-gradient(ellipse at 40% 25%,var(--base) 21%,var(--base) 52%,var(--shade) 97%);
+ box-shadow:inset -3px -6px 10px #0b24331f,0 6px 10px #18374a28;
+ transform-origin:50% 100%;animation:birthday-float 4s ease-in-out alternate infinite
+}
+#new-surprise.final-day-19 .ceiling-balloon.balloon-lime{--base:#9ed23e;--shade:#528e21;--lit:#e8ffa1}
+#new-surprise.final-day-19 .ceiling-balloon.balloon-royal{--base:#20459d;--shade:#0b1d55;--lit:#7d9de9}
+#new-surprise.final-day-19 .ceiling-balloon:nth-child(2n){margin-top:18px;animation-delay:-1.6s}
+#new-surprise.final-day-19 .ceiling-balloon:nth-child(3n){margin-top:4px;animation-delay:-2.7s}
+#new-surprise.final-day-19 .ceiling-balloon:nth-child(5){margin-top:31px}
+#new-surprise.final-day-19 .ceiling-balloon::after,#new-surprise.final-day-19 .helium-balloon::after{content:"";position:absolute;top:calc(100% - 3px);left:calc(50% - 5px);width:10px;height:8px;border-radius:2px;background:var(--base);clip-path:polygon(50% 0,100% 100%,0 100%)}
+#new-surprise.final-day-19 .curl-ribbon{
+ position:absolute;top:calc(100% + 5px);left:calc(50% - 6px);width:12px;height:65px;border:0;border-radius:0;transform:none;
+ background:repeating-linear-gradient(145deg,#f8faf9 0 6px,#b3bfc9 7px 10px,#677680 11px 14px,#ffffff 15px 20px);
+ clip-path:polygon(42% 0,90% 10%,100% 17%,70% 26%,27% 35%,12% 44%,55% 53%,90% 63%,92% 72%,52% 81%,29% 89%,65% 100%,22% 100%,3% 90%,20% 80%,55% 71%,58% 65%,17% 55%,0 46%,9% 37%,50% 27%,67% 19%,48% 13%,12% 0);
+ filter:drop-shadow(1px 2px 1px #20324655)
+}
+#new-surprise.final-day-19 .party-bunting{top:119px;left:10%;right:10%;height:20px;transform:rotate(-2deg);border-top:1px solid #659b32;z-index:3}
+#new-surprise.final-day-19 .party-bunting i,#new-surprise.final-day-19 .party-bunting i:nth-child(n){background:#80c32f;width:23px;height:25px}
+#new-surprise.final-day-19 .birthday-foil{height:112px;position:relative;z-index:1;margin:0 auto 3px;gap:5px;transform:rotate(-4deg)}
+#new-surprise.final-day-19 .birthday-foil span{
+ color:#c5cbd0;font-family:Arial,Helvetica,sans-serif;font-weight:900;font-size:clamp(100px,31vw,144px);
+ background:linear-gradient(155deg,#3a4954 0%,#aab4bb 9%,#fff 20%,#dbe1e5 29%,#64717b 35%,#e9eef0 42%,#fff 52%,#8c969f 58%,#c7cdd2 65%,#526472 74%,#f8faf9 83%,#8e9ba4 99%);
+ -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
+ -webkit-text-stroke:1px #f1f1f1;filter:drop-shadow(0 5px 2px #30435999) drop-shadow(0 7px 4px #24354d44)
+}
+#new-surprise.final-day-19 .birthday-banner{text-align:center;color:#1e3654;font-size:14px;letter-spacing:.1em;text-transform:uppercase;font-weight:bold;margin:9px 0 22px}
+#new-surprise.final-day-19 .birthday-hanging{gap:19px 13px;align-items:start}
+#new-surprise.final-day-19 .birthday-hanging .helium-balloon{--base:#9ed23e;--shade:#528e21;--lit:#e8ffa1;width:76px;height:99px;border-radius:50% 50% 46% 46% / 45% 45% 56% 56%;background:radial-gradient(ellipse at 31% 24%,var(--lit) 0%,transparent 27%),radial-gradient(ellipse at 40% 25%,var(--base) 21%,var(--base) 52%,var(--shade) 97%);box-shadow:inset -4px -5px 10px #16314724,0 6px 8px #1d344f33}
+#new-surprise.final-day-19 .hanger-1 .helium-balloon,#new-surprise.final-day-19 .hanger-3 .helium-balloon{--base:#20459d;--shade:#0b1d55;--lit:#7d9de9}
+#new-surprise.final-day-19 .hanger-2 .helium-balloon{--base:#f8f8f1;--shade:#aeb6bd;--lit:#fff}
+#new-surprise.final-day-19 .helium-balloon .curl-ribbon{height:49px}
+#new-surprise.final-day-19 .birthday-keepsake{margin-top:54px;max-width:190px;background:#fffefa;padding:5px 5px 14px;border:1px solid #c3ccd1;box-shadow:0 8px 15px #16283f59}
+#new-surprise.final-day-19 .birthday-keepsake::before{background:linear-gradient(105deg,#bcc5cb,#fcfcfa,#9ca7af);width:25px;height:10px;left:calc(50% - 12px)}
+#new-surprise.final-day-19 .birthday-keepsake img{background:#edf0ed;object-fit:contain}
+#new-surprise.final-day-19 .birthday-caption{color:#eef4fb;letter-spacing:.01em;margin-top:25px}
+#new-surprise.final-day-19 .hanger-1,#new-surprise.final-day-19 .hanger-3{padding-top:18px}
+#new-surprise.final-days .paper-top span:last-child{text-align:right;color:#7b6257;font-size:11px;font-style:normal;letter-spacing:0}
+#new-surprise.final-days .love-paper{background:radial-gradient(ellipse at top left,#fffdf7,#fdf3e3 65%,#f3e5cf);box-shadow:0 4px 5px #4e29342b,0 12px 22px #4e293423;max-width:100%}
+#new-surprise.final-days .love-paper::before{border:1px solid #a9856065}
+@media(max-width:420px){
+ #new-surprise.final-day-19 .birthday-room{padding:135px 10px 16px}
+ #new-surprise.final-day-19 .ceiling-balloon{height:90px}
+ #new-surprise.final-day-19 .party-bunting{top:104px}
+ #new-surprise.final-day-19 .birthday-foil{height:97px}
+ #new-surprise.final-day-19 .birthday-hanging .helium-balloon{width:65px;height:84px}
+ #new-surprise.final-day-19 .birthday-keepsake{margin-top:53px}
+}
