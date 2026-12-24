@@ -1,0 +1,87 @@
+.final-days .intro{text-align:center;color:#825766;max-width:550px;margin:12px auto 23px}
+.final-days .letter{white-space:pre-line;line-height:1.8;margin:16px auto;text-align:left;max-width:560px;font-size:17px}
+.final-days .envelopes{display:grid;gap:12px}
+.final-days .env{position:relative;text-align:left;display:flex;align-items:center;gap:15px;background:linear-gradient(145deg,#782e49,#51172d);border:1px solid #b78b63;color:#fff7ee;padding:18px 14px;border-radius:10px;box-shadow:0 5px 12px #5b1b3220;min-height:99px}
+.final-days .env[aria-expanded=true]{background:#243a55}
+.final-days .env .fold{display:grid;place-items:center;flex:0 0 68px;height:47px;background:#efd8ba;border:1px solid #c59c72;border-radius:3px;position:relative;overflow:hidden;color:#722944;isolation:isolate}
+.final-days .fold:before{content:"";width:52px;height:52px;transform:rotate(45deg);background:#f8e4ce;position:absolute;top:-28px;z-index:-1;border:1px solid #c59c72}
+.final-days .fold b{background:#7b2944;border:1px solid #ad6276;border-radius:100%;width:23px;height:23px;line-height:21px;text-align:center;color:#f8e4ce;box-shadow:0 1px 2px #5228}
+.final-days .env strong{font-weight:normal;font-size:17px;line-height:1.3}
+.final-days .env small{display:block;color:#f0d2ce;margin-top:5px;font:11px system-ui,sans-serif}
+.final-days .envelope-letter{padding:10px 2px;animation:appear .5s ease}
+.final-days .photo{display:block;width:100%;max-height:520px;object-fit:contain;background:#f3e9e2;border-radius:9px;margin:14px auto}
+.final-days .gallery{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:25px}
+.final-days .polaroid{margin:0;background:white;padding:7px 7px 12px;box-shadow:0 3px 10px #412d2426;border-radius:2px;transform:rotate(-2deg);position:relative}
+.final-days .polaroid:nth-child(even){transform:rotate(2deg)}
+.final-days .polaroid img{display:block;width:100%;height:190px;object-fit:contain;background:#f4ece5}
+.final-days .polaroid:before{content:"";position:absolute;top:-7px;left:calc(50% - 19px);width:38px;height:16px;background:#d9b27ca0;transform:rotate(-5deg)}
+.final-days .balloons{text-align:center;font-size:40px;animation:float 3s ease-in-out infinite}
+.final-days .field{display:block;margin:14px 0}
+.final-days .field span{font-weight:bold;color:#6c3046;font-size:15px}
+.final-days .field textarea,.final-days input[type=text]{display:block;width:100%;background:#fff;border:1px solid #dcc7c7;color:#432936;min-height:48px;padding:12px;border-radius:8px;margin-top:5px;resize:vertical}
+.final-days .field textarea{min-height:100px}
+.final-days .field textarea::placeholder,.final-days input::placeholder{color:#957f84}
+.final-days .checkrow{display:flex;align-items:center;gap:11px;padding:12px 0;border-bottom:1px solid #eaded8;cursor:pointer}
+.final-days .checkrow input{width:20px;height:20px;accent-color:var(--wine);flex-shrink:0}
+.final-days .checkrow:has(input:checked) span{color:#6a3147;font-weight:bold}
+.final-days .progress{background:#ecdde0;border-radius:10px;overflow:hidden;height:7px;margin:8px 0 18px}
+.final-days .progress i{display:block;height:100%;background:linear-gradient(90deg,#641e37,#b26583);transition:width .3s}
+.final-days .muted{font:13px/1.6 system-ui,sans-serif;color:#806f73}
+.final-days .bar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.final-days .bar input{flex:1;min-width:130px;margin:0}
+.final-days .action{background:var(--wine);border:1px solid var(--wine);color:white;border-radius:8px;padding:11px 17px;font-size:15px}
+.final-days .secondary{background:transparent;color:var(--wine);border:1px solid #bc98a2}
+.final-days .questions fieldset{border:1px solid #ddc3c7;border-radius:12px;margin:15px 0;padding:16px;background:#fffdf9}
+.final-days .questions legend{color:var(--wine);font-size:19px;padding:0 5px}
+.final-days .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.final-days .pair .field{margin:0}
+.final-days .pair textarea{min-height:100px}
+.final-days .wish{border-left:3px solid #ba8d66;padding-left:13px}
+.final-days .capsule{background:linear-gradient(150deg,#242f4b,#5a2038);border:1px solid #c99e62;border-radius:14px;color:#fdf0e5;text-align:center;padding:22px;margin:20px 0}
+.final-days .capsule .big{font-size:49px;line-height:1.2}
+.final-days .capsule h3{font-weight:400;font-size:24px;margin:10px 0}
+.final-days .count{font:600 17px/1.8 system-ui,sans-serif;color:#f3d5a9;font-variant-numeric:tabular-nums}
+.final-days .capsule .action{background:#f5e4d1;color:#5c2038;border:0}
+.final-days .capsule .muted{color:#e4cdd1}
+.final-days .sealed-letter{white-space:pre-wrap;text-align:left;background:#fff8ee;color:#432936;padding:14px;border-radius:8px;margin-top:12px;overflow-wrap:anywhere}
+.final-days.christmas{background:linear-gradient(150deg,#6c243e,#3f1329 65%,#202f48);color:#fff4ea;border:1px solid #dab37d;isolation:isolate}
+.final-days.christmas h2{color:#fff3df;font-size:clamp(36px,8vw,53px)}
+.final-days.christmas .date,.final-days.christmas .intro{color:#e7c5a2}
+.final-days.christmas .letter{color:#fff2e9}
+.final-days .tree{position:relative;width:180px;height:200px;margin:12px auto 24px;filter:drop-shadow(0 0 13px #c49d6255);display:flex;align-items:center;flex-direction:column}
+.final-days .tree .star{color:#ffdfa2;font-size:36px;line-height:1;z-index:2;text-shadow:0 0 15px #ffe4ac;animation:twinkle 2s infinite alternate}
+.final-days .branch{position:absolute;background:linear-gradient(120deg,#365d58,#143c3e);clip-path:polygon(50% 0,100% 100%,0 100%);height:75px;width:95px;top:24px}
+.final-days .branch.b2{width:130px;top:57px;height:88px}
+.final-days .branch.b3{width:164px;top:92px;height:86px}
+.final-days .trunk{position:absolute;top:170px;width:23px;height:24px;background:#a97c5d;border-radius:2px}
+.final-days .ornament{position:absolute;border-radius:50%;width:7px;height:7px;background:#f8dba0;box-shadow:0 0 8px #fbe1a9;animation:twinkle 1.6s infinite alternate}
+.final-days .ornament:nth-child(odd){background:#a9d7ef;box-shadow:0 0 10px #a9d7ef;animation-delay:.6s}
+.final-days .note{border:1px solid #e1ba82;background:#f3e1d20b;border-radius:12px;padding:19px 17px;text-align:center;font-size:20px;color:#fae2bd;margin:25px 0 4px}
+
+.final-modal{--wine:#641e37;--deep:#391123;--navy:#192f4b;--cream:#fffaf3;--gold:#c99e62;--ink:#432936;--blue:#a9d7ef;background:linear-gradient(145deg,#fffaf3,#f7e8e6);color:var(--ink);border:1px solid #c99e62;box-shadow:0 20px 80px #39112366;width:min(calc(100% - 24px),520px)}
+.final-modal #modal-title{color:var(--wine);font-size:clamp(29px,6vw,40px);line-height:1.15;font-weight:400}
+.final-modal #modal-date{color:#865165;letter-spacing:.18em}
+.final-modal .close{color:var(--wine)}
+.final-modal #modal-button{background:var(--wine);color:white;border:1px solid #b68c61}
+.final-modal::backdrop{background:#241021a3;backdrop-filter:blur(8px)}
+.final-days{--wine:#641e37;--deep:#391123;--navy:#192f4b;--cream:#fffaf3;--gold:#c99e62;--ink:#432936;--blue:#a9d7ef;box-sizing:border-box;position:relative;line-height:1.65;text-align:left;animation:final-reveal .65s ease both}
+.final-days *{box-sizing:border-box}.final-days button,.final-days textarea,.final-days input{font:inherit}.final-days button{cursor:pointer}.final-days button:focus-visible,.final-days input:focus-visible,.final-days textarea:focus-visible{outline:3px solid #86c4ef;outline-offset:2px}
+#new-surprise.final-days p{color:inherit}.final-days .letter{background:transparent;color:inherit;padding:0}.final-days .env{width:100%}
+.final-days .envelope-letter[hidden]{display:none!important}
+.final-days .birthday-photo{height:190px;max-width:100%}.final-days .wish{background:transparent;border:0;border-left:3px solid #ba8d66;border-radius:0;padding-left:13px}
+.final-days .action{white-space:normal}.final-days .action:active{transform:scale(.98)}
+.final-days input[type=checkbox]{cursor:pointer}
+.gift.special,.gift.special.unlocked,.gift.special.opened{background:linear-gradient(140deg,#822b49,#45172c 62%,#1e314e);color:#fff6e8;border:2px solid #d7b17c;box-shadow:0 8px 30px #561c3944}
+.gift.special .gift-label{color:#f3d7aa}
+.final-modal.christmas-modal{background:radial-gradient(ellipse at top,#8b4059,#5e203a 43%,#381327 75%,#1d2e48);color:#fff4ea;border:1px solid #e0bc85;box-shadow:0 0 40px #d3a86b44,0 25px 100px #210b20aa}
+.christmas-modal #modal-title{color:#fff1d9;font-size:clamp(35px,8vw,48px);text-shadow:0 0 26px #ffdaa32c}
+.christmas-modal #modal-date,.christmas-modal .close{color:#efd5b3}
+.christmas-modal #modal-button{background:#f5e2c9;color:#571e35;border-color:#efd1a0}
+.final-days.christmas{background:none;border:none;color:#fff4ea;isolation:isolate}
+.final-days.christmas .letter{color:#fff4ea}
+@keyframes final-reveal{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes float{50%{transform:translateY(-7px)}}
+@keyframes twinkle{to{opacity:.45}}
+@media(max-width:480px){.final-days .pair{grid-template-columns:1fr}.final-days .polaroid img{height:145px}.final-days .letter{font-size:16px}}
+@media(prefers-reduced-motion:reduce){.final-days,.final-days *{animation:none!important;transition:none!important}}
